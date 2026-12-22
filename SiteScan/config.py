@@ -9,7 +9,7 @@ class Config:
     SECRET_KEY = os.environ.get("SITESCAN_SECRET_KEY", "sitescan-dev-secret-change-in-production")
 
     # Directories
-    UPLOAD_FOLDER = str(BASE_DIR / "uploads")
+    UPLOAD_FOLDER = "/tmp/sitescan_uploads"
     SAMPLE_IMAGES_FOLDER = str(BASE_DIR / "static" / "images")
     MODELS_FOLDER = str(BASE_DIR / "models")
     DATABASE_DIR = str(BASE_DIR / "database")
